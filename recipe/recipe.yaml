@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.44.0"
+  version: "0.45.0"
 
 package:
   name: regal
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/StyraInc/regal/archive/v${{ version }}.tar.gz
-  sha256: b18f3f3a20222ca8eb13da0f8e52c2fbca7eeb4286a6db115123a28428ba0078
+  sha256: 0035f12ba8e9fa7377bcfcdd2af42d0dd3632e9074cde5a7e152581def50e608
 
 build:
   number: 0
